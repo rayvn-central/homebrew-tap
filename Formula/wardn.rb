@@ -1,8 +1,8 @@
 class Wardn < Formula
   desc "Encrypted Bitwarden vault backup and restore using Age encryption"
   homepage "https://github.com/phoggy/wardn"
-  url "https://github.com/phoggy/wardn/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "42a442515e577bc76bd5b26120606270937d33dbd896b4b6af15cb50dacd8428"
+  url "https://github.com/phoggy/wardn/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "7ac3f8a2be5c1731e4f3370b081d2243f126573b28306562f1bb8d0e414983a2"
   license "GPL-3.0-only"
 
   depends_on "bash"
