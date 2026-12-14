@@ -1,8 +1,8 @@
 class Rayvn < Formula
   desc "Libraries and tools to build, test, document and release bash 5.3+ programs"
   homepage "https://github.com/phoggy/rayvn"
-  url "https://github.com/phoggy/rayvn/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "0873605f56406de1e00bdd7737599da39e4321cdc2f65317f969ad08a948c399"
+  url "https://github.com/phoggy/rayvn/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "acae42bc21c74e36800d73c6a6f864aa68e10042e64046aacf6c5a17bff08006"
   license "GPL-3.0-only"
 
   depends_on "bash"
@@ -21,7 +21,6 @@ class Rayvn < Formula
     bin.install "bin/rayvn-bash" # the interpreter of rayvn scripts' #!/usr/bin/env rayvn-bash shebang
     bin.install "bin/rayvn-tmp"
     (share/"rayvn"/"lib").install Dir["lib/*.sh"]
-    (share/"rayvn"/"templates").install Dir["templates/*"]
     (share/"rayvn"/"etc").install Dir["etc/*"]
     (share/"rayvn").install "rayvn.pkg"
     bash_completion.install "completions/rayvn.bash" => "rayvn"
