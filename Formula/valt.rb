@@ -1,8 +1,8 @@
 class Valt < Formula
   desc "Public key encryption for files and archives, using age and minisign"
   homepage "https://github.com/phoggy/valt"
-  url "https://github.com/phoggy/valt/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "0f66c351172f59011351caf725dd33351c4cb094d6d120cad144b04b7c3e005d"
+  url "https://github.com/phoggy/valt/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "e22b1f516153ec3609f5451b910132873d9e20a6bee65b095385a6edca5623f5"
   license "GPL-3.0-only"
 
   depends_on "bash"
@@ -13,7 +13,7 @@ class Valt < Formula
   depends_on "rayvn-central/tap/phraze"
   depends_on "rayvn-central/tap/mrld"
   depends_on "jq"
-  depends_on "rayvn-central/tap/minisign"
+  depends_on "minisign"
   depends_on "qrtool"
   depends_on "typst"
   depends_on "exiftool"
