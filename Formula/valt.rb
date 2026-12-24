@@ -1,8 +1,8 @@
 class Valt < Formula
   desc "Public key encryption for files and archives, using age and minisign"
   homepage "https://github.com/phoggy/valt"
-  url "https://github.com/phoggy/valt/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "99fa24acb462896d612b25c59764b49d57b2265fd4d455be6d7221d2706365a0"
+  url "https://github.com/phoggy/valt/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "4fbccbf65d0b6f055c8215bf487b47b5137d26ed2ec5bbdd4a532f98c4e4c0bf"
   license "GPL-3.0-only"
 
   depends_on "bash"
