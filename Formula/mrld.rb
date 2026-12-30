@@ -1,23 +1,23 @@
 class Mrld < Formula
-  version "0.1.17"
+  version "0.1.18"
   on_macos do
     on_arm do
-      url "https://github.com/phoggy/mrld/releases/download/v0.1.17/mrld-aarch64-apple-darwin.tar.xz"
-      sha256 "fa6123ca5b02711f02c9da64f9d1cb37b2f6c6dc8b9b92dde2ea395f5fd0bd9a"
+      url "https://github.com/phoggy/mrld/releases/download/v0.1.18/mrld-aarch64-apple-darwin.tar.xz"
+      sha256 "f34792b41f3b341a145f53de9e52355ddae48b108ce3601e5c5a86b8349819d5"
     end
     on_intel do
-      url "https://github.com/phoggy/mrld/releases/download/v0.1.17/mrld-x86_64-apple-darwin.tar.xz"
-      sha256 "da2f035f2272815c236c5c6abf55cbf57fbedb084f56a8f3c1f09af1572ae0cd"
+      url "https://github.com/phoggy/mrld/releases/download/v0.1.18/mrld-x86_64-apple-darwin.tar.xz"
+      sha256 "c9387d4c39ae4aa86b1fc3b2b809b1ee12ff669a0627b5b95b4bd44e07e1b388"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/phoggy/mrld/releases/download/v0.1.17/mrld-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "343e2ae0b38c1aee510943109b0925edf4857ca344d70d3d38f27ee9f523fdf8"
+      url "https://github.com/phoggy/mrld/releases/download/v0.1.18/mrld-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b2776051f38e0645fa0c0c0a5451d081e5da7ac89b7609b856ad52ce22e01df5"
     end
     on_intel do
-      url "https://github.com/phoggy/mrld/releases/download/v0.1.17/mrld-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "76211c14b3ea37ce80859deb6929c6b018b170e00e843818aa779c40510ecdad"
+      url "https://github.com/phoggy/mrld/releases/download/v0.1.18/mrld-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8ef0098dcaab25e651afa0e0cbd1a99c4d6a01ae8b1d0c83af880fa39c64e0c5"
     end
   end
 
