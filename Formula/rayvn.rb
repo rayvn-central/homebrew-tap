@@ -1,8 +1,8 @@
 class Rayvn < Formula
   desc "Libraries and tools to build, test, document and release bash 5.3+ programs"
   homepage "https://github.com/phoggy/rayvn"
-  url "https://github.com/phoggy/rayvn/archive/refs/tags/v0.13.0.tar.gz"
-  sha256 "7ec4537f2a4be95cc28b5fedfda0838e2264cb6e7761801247b9a236399cab8c"
+  url "https://github.com/phoggy/rayvn/archive/refs/tags/v0.13.1.tar.gz"
+  sha256 "810ed528e029bd6edcfa3c72bb79d5a83ef7de6db903c56466b68063adb718e1"
   license "GPL-3.0-only"
 
   depends_on "bash"
